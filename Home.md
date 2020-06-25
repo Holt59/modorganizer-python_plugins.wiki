@@ -8,7 +8,7 @@ This guide assumes that:
 - You have [Visual Studio Code](https://code.visualstudio.com/) installed with the [Python extension](https://marketplace.visualstudio.com/items?itemName=ms-python.python).
 - You have Python installed: https://www.python.org/downloads/. 
   - It is recommended but not mandatory to use the Python version that is used by MO2. 
-    You can check the `pythonXX.dll` in the MO2 installation folder (`python38.dll` means Python 3.8).
+    You can check the `pythonXX.dll` in the MO2 installation folder to find the Python version used by MO2 (`python38.dll` means Python 3.8).
 - You obviously need a valid MO2 installation: https://github.com/modorganizer2/modorganizer
   - This guide is written for MO2 &geq; 2.3.0.
 
